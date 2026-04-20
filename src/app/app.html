@@ -1,0 +1,26 @@
+<div class="h-dvh flex items-center justify-center bg-neutral-900 text-neutral-100">
+  <div class="text-center">
+    <h1 class="text-4xl font-semibold tracking-tight">
+      Hello World 👋
+    </h1>
+    <span class="italic text-sm">
+      From Angular
+    </span>
+    
+    <div>
+      <h2>Count: {{ count() }}</h2>
+      <div class="mt-2 flex gap-2 w-full">
+        @for (btn of buttons; track btn.label) {
+          <button
+            class="rounded-md px-6 py-2 cursor-pointer flex-1"
+            [class]="btn.color"
+            (click)="handle(btn.action)"
+          >
+            {{ btn.label }}
+          </button>
+        }
+      </div>
+    </div>
+
+  </div>
+</div>
